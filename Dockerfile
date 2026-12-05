@@ -1,10 +1,6 @@
 # Get the official nginx image
-FROM "docker/nginx"
+FROM nginx:latest 
 
 # Copy our own index.html
-COPY "./index.html" "/usr/share/nginx/html"
-
-# Run the server using nginx
-RUN "nginx serve index"
-
+COPY . "/usr/share/nginx/html/"
 
